@@ -292,7 +292,7 @@ export default function OverviewPage() {
                 <span className="badge-rubik bg-[var(--red)] text-white">
                   DEMO A • HR POLICY
                 </span>
-                <span className="font-serif text-3xl font-bold text-[var(--ink)]">60.9%</span>
+                <span className="font-serif text-3xl font-bold text-[var(--ink)]">70.9%</span>
               </div>
 
               <h3 className="heading-serif text-3xl text-[var(--ink)]">HR Policy Assistant</h3>
@@ -515,11 +515,10 @@ Strictly refuse uncertified emergency life-saving apparatus (LSA/FFA) substituti
                       </td>
                       <td className="py-4 px-4">
                         <span
-                          className={`badge-rubik ${
-                            r.status === "completed"
+                          className={`badge-rubik ${r.status === "completed"
                               ? "bg-[var(--green)] text-white"
                               : "bg-[var(--yellow)] text-[var(--ink)]"
-                          }`}
+                            }`}
                         >
                           {r.status}
                         </span>
