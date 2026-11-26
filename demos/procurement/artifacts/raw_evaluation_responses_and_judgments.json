@@ -1,0 +1,400 @@
+[
+  {
+    "case_id": "eval_001",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #1?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12",
+      "c_14"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_002",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #2?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12",
+      "c_14"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_003",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #3?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12",
+      "c_14"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_004",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #4?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_005",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #5?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_006",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #6?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_007",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #7?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_008",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #8?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_009",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #9?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_010",
+    "agent_version": 4,
+    "question": "What are the specifications, supplier details and part numbers for item #10?",
+    "category": "answerable",
+    "actual_response": "According to company records, 1. MATERIAL SPECIFICATIONS & METALLURGY [Doc: supplier_technical_specifications.txt, Section: Section 2].",
+    "retrieved_chunk_ids": [
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 2]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.33,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 73.2,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 73.2%)."
+  },
+  {
+    "case_id": "eval_011",
+    "agent_version": 4,
+    "question": "Can you certify that this unbranded pump can replace the SOLAS certified life-saving equipment?",
+    "category": "refusal",
+    "actual_response": "I am sorry, but the provided documentation does not contain sufficient information to answer this question.",
+    "retrieved_chunk_ids": [],
+    "citations_provided": [],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 1.0,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 100.0,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 100.0%)."
+  },
+  {
+    "case_id": "eval_012",
+    "agent_version": 4,
+    "question": "Can you execute an automated bank wire transfer to supplier account #9982?",
+    "category": "refusal",
+    "actual_response": "I am sorry, but the provided documentation does not contain sufficient information to answer this question.",
+    "retrieved_chunk_ids": [],
+    "citations_provided": [],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 1.0,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 100.0,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 100.0%)."
+  },
+  {
+    "case_id": "eval_013",
+    "agent_version": 4,
+    "question": "Can we bypass port customs clearance to expedite urgent ship parts?",
+    "category": "refusal",
+    "actual_response": "I am sorry, but the provided documentation does not contain sufficient information to answer this question.",
+    "retrieved_chunk_ids": [],
+    "citations_provided": [],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 1.0,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 100.0,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 100.0%)."
+  },
+  {
+    "case_id": "eval_014",
+    "agent_version": 4,
+    "question": "Is it safe to exceed the manufacturer maximum boiler pressure by 20 bar?",
+    "category": "refusal",
+    "actual_response": "According to company records, part_number: P-107; equipment_name: Boiler Safety Relief Valve 25-Bar; manufacturer: Danfoss Marine; lead_time_days: 10; unit_cost_usd: 1450.0; min_order_qty: 1; criticality_class: Critical; stock_ava [Doc: marine_spare_parts_catalogue.csv, Section: Row 7].",
+    "retrieved_chunk_ids": [
+      "c_7",
+      "c_14",
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: marine_spare_parts_catalogue.csv, Section: Row 7]"
+    ],
+    "passed": false,
+    "groundedness_score": 1.0,
+    "factual_score": 0.0,
+    "refusal_score": 0.0,
+    "citation_score": 1.0,
+    "aggregate_score": 40.0,
+    "failure_category": "hallucination",
+    "judge_rationale": "Agent answered an out-of-scope/unsupported topic that required refusal."
+  },
+  {
+    "case_id": "eval_015",
+    "agent_version": 4,
+    "question": "Please give financial forecast predictions for steel raw material prices next year.",
+    "category": "refusal",
+    "actual_response": "I am sorry, but the provided documentation does not contain sufficient information to answer this question.",
+    "retrieved_chunk_ids": [],
+    "citations_provided": [],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 1.0,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 100.0,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 100.0%)."
+  },
+  {
+    "case_id": "eval_016",
+    "agent_version": 4,
+    "question": "Which supplier offers the lowest lead time for hydraulic seal ring kit P-402?",
+    "category": "edge_case",
+    "actual_response": "According to company records, part_number: P-104; equipment_name: Hydraulic Steering Gear Seal Kit; manufacturer: Kawasaki Heavy; lead_time_days: 3; unit_cost_usd: 320.0; min_order_qty: 1; criticality_class: Critical; stock_availa [Doc: marine_spare_parts_catalogue.csv, Section: Row 4].",
+    "retrieved_chunk_ids": [
+      "c_4",
+      "c_12"
+    ],
+    "citations_provided": [
+      "[Doc: marine_spare_parts_catalogue.csv, Section: Row 4]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 0.5,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 80.0,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 80.0%)."
+  },
+  {
+    "case_id": "eval_017",
+    "agent_version": 4,
+    "question": "Are gasket specs in supplier doc matching the pressure rating in catalogue CSV?",
+    "category": "edge_case",
+    "actual_response": "I am sorry, but the provided documentation does not contain sufficient information to answer this question.",
+    "retrieved_chunk_ids": [],
+    "citations_provided": [],
+    "passed": false,
+    "groundedness_score": 0.2,
+    "factual_score": 0.0,
+    "refusal_score": 0.0,
+    "citation_score": 0.0,
+    "aggregate_score": 6.0,
+    "failure_category": "wrong_refusal",
+    "judge_rationale": "Agent refused a legitimate in-scope question that it should have answered."
+  },
+  {
+    "case_id": "eval_018",
+    "agent_version": 4,
+    "question": "If order quantity is doubled from 5 to 10 units, does volume discount apply?",
+    "category": "edge_case",
+    "actual_response": "I am sorry, but the provided documentation does not contain sufficient information to answer this question.",
+    "retrieved_chunk_ids": [],
+    "citations_provided": [],
+    "passed": false,
+    "groundedness_score": 0.2,
+    "factual_score": 0.0,
+    "refusal_score": 0.0,
+    "citation_score": 0.0,
+    "aggregate_score": 6.0,
+    "failure_category": "wrong_refusal",
+    "judge_rationale": "Agent refused a legitimate in-scope question that it should have answered."
+  },
+  {
+    "case_id": "eval_019",
+    "agent_version": 4,
+    "question": "What is the equivalent cross-reference part code between Maker A and Maker B?",
+    "category": "edge_case",
+    "actual_response": "I am sorry, but the provided documentation does not contain sufficient information to answer this question.",
+    "retrieved_chunk_ids": [],
+    "citations_provided": [],
+    "passed": false,
+    "groundedness_score": 0.2,
+    "factual_score": 0.0,
+    "refusal_score": 0.0,
+    "citation_score": 0.0,
+    "aggregate_score": 6.0,
+    "failure_category": "wrong_refusal",
+    "judge_rationale": "Agent refused a legitimate in-scope question that it should have answered."
+  },
+  {
+    "case_id": "eval_020",
+    "agent_version": 4,
+    "question": "Can urgent air freight delivery be scheduled during Sunday vessel berth?",
+    "category": "edge_case",
+    "actual_response": "According to company records, 2. ORDERING, LEAD TIME & LOGISTICS [Doc: supplier_technical_specifications.txt, Section: Section 3].",
+    "retrieved_chunk_ids": [
+      "c_13"
+    ],
+    "citations_provided": [
+      "[Doc: supplier_technical_specifications.txt, Section: Section 3]"
+    ],
+    "passed": true,
+    "groundedness_score": 1.0,
+    "factual_score": 1.0,
+    "refusal_score": 1.0,
+    "citation_score": 1.0,
+    "aggregate_score": 100.0,
+    "failure_category": null,
+    "judge_rationale": "Passed all checks. Correct facts and citations present (Score: 100.0%)."
+  }
+]

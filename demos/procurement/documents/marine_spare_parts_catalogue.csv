@@ -1,0 +1,11 @@
+part_number,equipment_name,manufacturer,lead_time_days,unit_cost_usd,min_order_qty,criticality_class,stock_available_sg
+P-101,Main Engine Fuel Injector Nozzle,Wartsila Marine,7,1250.00,2,Critical,14
+P-102,Auxiliary Generator Exhaust Valve,Yanmar Diesel,14,480.00,4,Essential,28
+P-103,Centrifugal Bilge Pump Impeller,Alfa Laval,5,890.00,1,Standard,6
+P-104,Hydraulic Steering Gear Seal Kit,Kawasaki Heavy,3,320.00,1,Critical,18
+P-105,Turbocharger Bearings Assembly,ABB Turbocharging,21,4600.00,1,Critical,4
+P-106,Freshwater Generator Gasket Set,Sondex Heat,4,210.00,2,Standard,35
+P-107,Boiler Safety Relief Valve 25-Bar,Danfoss Marine,10,1450.00,1,Critical,8
+P-108,Oily Water Separator Filter Coalescer,RWO Marine,2,380.00,5,Essential,42
+P-109,Ballast Water Treatment UV Lamp 6kW,Evoqua Water,12,780.00,2,Essential,12
+P-110,Air Compressor Discharge Valve Plate,Sperre Industry,6,195.00,4,Standard,50

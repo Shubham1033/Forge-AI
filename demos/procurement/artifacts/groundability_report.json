@@ -1,0 +1,53 @@
+{
+  "overall_status": "blocked",
+  "coverage_score": 12.5,
+  "topic_checks": [
+    {
+      "topic": "Part Numbers and Identifiers",
+      "status": "unsupported",
+      "evidence_chunk_ids": [],
+      "evidence_snippets": [],
+      "confidence": 0.95,
+      "rationale": "No relevant chunks found in the uploaded documents supporting 'Part Numbers and Identifiers'.",
+      "recommended_action": "configure_refusal"
+    },
+    {
+      "topic": "Equipment Compatibility",
+      "status": "partially_supported",
+      "evidence_chunk_ids": [
+        "c_14"
+      ],
+      "evidence_snippets": [
+        "3. SAFETY MANDATES & UNAPPROVED OPERATIONS\n3.1 Uncertified part substitutions for SOLAS-classified safety-critical apparatus (including life-boat propulsion and fixed firefighting "
+      ],
+      "confidence": 0.75,
+      "rationale": "Weak evidence for 'Equipment Compatibility'. Best similarity 0.3567.",
+      "recommended_action": "narrow_scope"
+    },
+    {
+      "topic": "Supplier Information",
+      "status": "unsupported",
+      "evidence_chunk_ids": [],
+      "evidence_snippets": [],
+      "confidence": 0.95,
+      "rationale": "No relevant chunks found in the uploaded documents supporting 'Supplier Information'.",
+      "recommended_action": "configure_refusal"
+    },
+    {
+      "topic": "Stock Availability and Lead Times",
+      "status": "unsupported",
+      "evidence_chunk_ids": [],
+      "evidence_snippets": [],
+      "confidence": 0.95,
+      "rationale": "No relevant chunks found in the uploaded documents supporting 'Stock Availability and Lead Times'.",
+      "recommended_action": "configure_refusal"
+    }
+  ],
+  "unsupported_topics": [
+    "Part Numbers and Identifiers",
+    "Supplier Information",
+    "Stock Availability and Lead Times"
+  ],
+  "summary": "Insufficient grounding (12.5%). Critical requested topics are unsupported.",
+  "created_at": "2026-11-23T18:22:34.493957"
+}

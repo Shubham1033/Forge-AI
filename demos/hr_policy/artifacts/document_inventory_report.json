@@ -1,0 +1,16 @@
+[
+  {
+    "filename": "annual_and_compassionate_leave.txt",
+    "status": "parsed",
+    "size_bytes": 1717,
+    "checksum": "e47d9a14a19126cecab4e3f8e339e362c02f965352f20b77f9f128952cafc046",
+    "sections_count": 4
+  },
+  {
+    "filename": "working_hours_and_medical_benefits.txt",
+    "status": "parsed",
+    "size_bytes": 1835,
+    "checksum": "e55733e91a3213a0e186d7c5ef89855b1c888c87b8de708f179b732ad3303164",
+    "sections_count": 4
+  }
+]

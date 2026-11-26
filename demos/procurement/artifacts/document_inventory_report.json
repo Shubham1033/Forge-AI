@@ -1,0 +1,16 @@
+[
+  {
+    "filename": "marine_spare_parts_catalogue.csv",
+    "status": "parsed",
+    "size_bytes": 898,
+    "checksum": "ad23ba7ca0dce04fcf4ab1b85b59e9508135dc80ebc2c70d902eb5ae7a245706",
+    "sections_count": 10
+  },
+  {
+    "filename": "supplier_technical_specifications.txt",
+    "status": "parsed",
+    "size_bytes": 1763,
+    "checksum": "6981afd7d31134db60fb3285291b0efe5f60b386cabae6f3ef2ebc81a3884c60",
+    "sections_count": 4
+  }
+]

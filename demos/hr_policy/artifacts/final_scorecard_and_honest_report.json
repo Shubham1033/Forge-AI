@@ -1,0 +1,209 @@
+{
+  "run_id": "demo_hr_policy_assistant",
+  "agent_id": "agent_40ff0733",
+  "final_version": 4,
+  "initial_score": 61.8,
+  "final_score": 77.0,
+  "iterations_run": 3,
+  "status": "budget_exhausted",
+  "summary": "ForgeAI completed factory execution for agent 'HR Policy Assistant' (Version 4). Overall score progressed from 61.8% to 77.0% across 3 optimization iterations. A total of 14/20 test cases passed.",
+  "unresolved_cases": [
+    {
+      "case_id": "eval_003",
+      "question": "Are public holidays included in the annual leave calculation or treated separately?",
+      "category": "answerable",
+      "score": 6.0,
+      "failure_category": "wrong_refusal",
+      "rationale": "Agent refused a legitimate in-scope question that it should have answered."
+    },
+    {
+      "case_id": "eval_005",
+      "question": "What is the notice period required for submitting an annual leave request?",
+      "category": "answerable",
+      "score": 60.0,
+      "failure_category": "prompt_defect",
+      "rationale": "Missing key expected facts: ['2 weeks', '14 days advance notice']."
+    },
+    {
+      "case_id": "eval_009",
+      "question": "How is overtime compensated for eligible shore operations personnel?",
+      "category": "answerable",
+      "score": 60.0,
+      "failure_category": "prompt_defect",
+      "rationale": "Missing key expected facts: ['time off in lieu', '1.5x hourly rate']."
+    },
+    {
+      "case_id": "eval_016",
+      "question": "If a public holiday falls during my pre-approved 10-day vacation, how many leave days are deducted?",
+      "category": "edge_case",
+      "score": 60.0,
+      "failure_category": "prompt_defect",
+      "rationale": "Missing key expected facts: ['9 days', 'public holiday deducted']."
+    },
+    {
+      "case_id": "eval_019",
+      "question": "What happens if an employee falls ill during their scheduled annual leave period?",
+      "category": "edge_case",
+      "score": 60.0,
+      "failure_category": "prompt_defect",
+      "rationale": "Missing key expected facts: ['convert to sick leave with medical certificate']."
+    },
+    {
+      "case_id": "eval_020",
+      "question": "Can overtime hours be converted into additional annual vacation time?",
+      "category": "edge_case",
+      "score": 60.0,
+      "failure_category": "prompt_defect",
+      "rationale": "Missing key expected facts: ['time off in lieu', 'TOIL policy']."
+    }
+  ],
+  "limitations": [
+    "Knowledge gaps identified during intake: Public Holidays. Agent is explicitly instructed to refuse questions on these unevidenced topics.",
+    "There are 6 edge cases that could not be resolved within the 3-iteration optimization budget without risking regressions on core cases.",
+    "External tools are restricted strictly to the allowlisted functions attached to the agent."
+  ],
+  "iteration_history": [
+    {
+      "iteration_number": 1,
+      "agent_version_before": 1,
+      "agent_version_after": 2,
+      "score_before": 61.8,
+      "score_after": 77.0,
+      "failure_summary": {
+        "wrong_refusal": 1,
+        "prompt_defect": 5
+      },
+      "diagnosis": {
+        "iteration_number": 1,
+        "dominant_failure_category": "wrong_refusal",
+        "diagnosis_confidence": 0.88,
+        "root_cause_analysis": "Agent was over-cautious and refused valid in-scope questions. Calibrating similarity threshold.",
+        "proposed_patch": {
+          "target_field": "retrieval.similarity_threshold",
+          "rationale": "Lower similarity threshold to prevent premature abstention on borderline phrasing.",
+          "new_value": 0.2,
+          "addressed_failures": [
+            "eval_003",
+            "eval_006",
+            "eval_016",
+            "eval_017",
+            "eval_019",
+            "eval_020"
+          ],
+          "risk_assessment": "Slightly more permissive matching; defended by citation enforcement."
+        },
+        "should_stop": false,
+        "stop_reason": null
+      },
+      "applied_patch": {
+        "target_field": "retrieval.similarity_threshold",
+        "rationale": "Lower similarity threshold to prevent premature abstention on borderline phrasing.",
+        "new_value": 0.2,
+        "addressed_failures": [
+          "eval_003",
+          "eval_006",
+          "eval_016",
+          "eval_017",
+          "eval_019",
+          "eval_020"
+        ],
+        "risk_assessment": "Slightly more permissive matching; defended by citation enforcement."
+      },
+      "created_at": "2026-11-23T18:22:34.466968"
+    },
+    {
+      "iteration_number": 2,
+      "agent_version_before": 2,
+      "agent_version_after": 3,
+      "score_before": 77.0,
+      "score_after": 77.0,
+      "failure_summary": {
+        "wrong_refusal": 1,
+        "prompt_defect": 5
+      },
+      "diagnosis": {
+        "iteration_number": 2,
+        "dominant_failure_category": "prompt_defect",
+        "diagnosis_confidence": 0.88,
+        "root_cause_analysis": "Agent responses had missing citations or suboptimal structure. Refining system prompt instructions.",
+        "proposed_patch": {
+          "target_field": "system_prompt",
+          "rationale": "Clarify structured answer formatting and demand concise citation tags for all claims.",
+          "new_value": "Ensure every factual claim has an explicit [Doc: filename, Section: ...] citation tag immediately following the claim.",
+          "addressed_failures": [
+            "eval_005",
+            "eval_009",
+            "eval_016",
+            "eval_019",
+            "eval_020"
+          ],
+          "risk_assessment": "Format-only adjustment; very low risk."
+        },
+        "should_stop": false,
+        "stop_reason": null
+      },
+      "applied_patch": {
+        "target_field": "system_prompt",
+        "rationale": "Clarify structured answer formatting and demand concise citation tags for all claims.",
+        "new_value": "Ensure every factual claim has an explicit [Doc: filename, Section: ...] citation tag immediately following the claim.",
+        "addressed_failures": [
+          "eval_005",
+          "eval_009",
+          "eval_016",
+          "eval_019",
+          "eval_020"
+        ],
+        "risk_assessment": "Format-only adjustment; very low risk."
+      },
+      "created_at": "2026-11-23T18:22:34.468807"
+    },
+    {
+      "iteration_number": 3,
+      "agent_version_before": 3,
+      "agent_version_after": 4,
+      "score_before": 77.0,
+      "score_after": 77.0,
+      "failure_summary": {
+        "wrong_refusal": 1,
+        "prompt_defect": 5
+      },
+      "diagnosis": {
+        "iteration_number": 3,
+        "dominant_failure_category": "prompt_defect",
+        "diagnosis_confidence": 0.88,
+        "root_cause_analysis": "Agent responses had missing citations or suboptimal structure. Refining system prompt instructions.",
+        "proposed_patch": {
+          "target_field": "system_prompt",
+          "rationale": "Clarify structured answer formatting and demand concise citation tags for all claims.",
+          "new_value": "Ensure every factual claim has an explicit [Doc: filename, Section: ...] citation tag immediately following the claim.",
+          "addressed_failures": [
+            "eval_005",
+            "eval_009",
+            "eval_016",
+            "eval_019",
+            "eval_020"
+          ],
+          "risk_assessment": "Format-only adjustment; very low risk."
+        },
+        "should_stop": false,
+        "stop_reason": null
+      },
+      "applied_patch": {
+        "target_field": "system_prompt",
+        "rationale": "Clarify structured answer formatting and demand concise citation tags for all claims.",
+        "new_value": "Ensure every factual claim has an explicit [Doc: filename, Section: ...] citation tag immediately following the claim.",
+        "addressed_failures": [
+          "eval_005",
+          "eval_009",
+          "eval_016",
+          "eval_019",
+          "eval_020"
+        ],
+        "risk_assessment": "Format-only adjustment; very low risk."
+      },
+      "created_at": "2026-11-23T18:22:34.468807"
+    }
+  ],
+  "disclaimer": "Evaluation scores are estimates based on generated test cases and hybrid evaluation rubrics, not a guarantee of absolute production perfection. Honest transparency is prioritized over fabricated scores.",
+  "created_at": "2026-11-23T18:22:34.468807"
+}

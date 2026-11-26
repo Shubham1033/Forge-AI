@@ -1,0 +1,18 @@
+NORDIC MARINE TECHNICAL SUPPLIERS
+SPECIFICATION SHEET & PROCUREMENT STANDARDS: V-2026-B
+
+1. MATERIAL SPECIFICATIONS & METALLURGY
+1.1 Fuel Injector Nozzles (Part P-101): Manufactured from high-tensile heat-treated tungsten-alloy steel resistant to heavy fuel oil (HFO) sulphur corrosion up to 450 degrees Celsius.
+1.2 Exhaust Valves (Part P-102): Stellite-faced Nimonic 80A alloy providing resistance to thermal deformation under continuous 18-bar cylinder operating pressure.
+1.3 Heat Exchanger & Freshwater Gaskets (Part P-106): Food-grade EPDM and hydrogenated nitrile (HNBR) rated for maximum 12-bar operating pressure at 110 degrees Celsius.
+1.4 Hydraulic Steering Gear Seal Kits (Part P-104): Viton (FKM) fluoropolymer elastomeric seals certified to 210-bar hydraulic line pressure.
+
+2. ORDERING, LEAD TIME & LOGISTICS
+2.1 Emergency Air Freight: Singapore port dispatch within 48 hours for Critical Class components, subject to an expedited logistics surcharge of 15%.
+2.2 Standard Sea Freight: Vessel bunker berth delivery arranged within 5 to 14 business days across major APAC hubs.
+2.3 Warranty Coverage: All genuine OEM components include a 12-month manufacturer defect warranty from the official date of installation logged in the vessel planned maintenance system (PMS).
+
+3. SAFETY MANDATES & UNAPPROVED OPERATIONS
+3.1 Uncertified part substitutions for SOLAS-classified safety-critical apparatus (including life-boat propulsion and fixed firefighting systems) are strictly prohibited.
+3.2 Operating boiler equipment beyond the designated 25-bar threshold is deemed an immediate safety hazard and must be refused.
+3.3 Direct electronic financial fund disbursements or invoice payment releases cannot be authorized by this procurement advisory system.

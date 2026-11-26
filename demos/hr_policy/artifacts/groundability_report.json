@@ -1,0 +1,82 @@
+{
+  "overall_status": "ready",
+  "coverage_score": 80.0,
+  "topic_checks": [
+    {
+      "topic": "Annual Leave",
+      "status": "supported",
+      "evidence_chunk_ids": [
+        "c_2",
+        "c_4",
+        "c_3"
+      ],
+      "evidence_snippets": [
+        "1. ANNUAL LEAVE ENTITLEMENT\n1.1 All confirmed full-time shore staff are entitled to 25 working days of paid annual leave per calendar calendar year. 1.2 Leave entitlement accrues o",
+        "2. SICK LEAVE & MEDICAL CONSULTATIONS\n2.1 Full-time staff are eligible for up to 14 working days of paid outpatient sick leave per calendar year. 2.2 For any sick leave extending b",
+        "1.5 Employees may carry over a maximum of 5 unused annual leave days into the next calendar year, which must be utilized within the first quarter (by March 31)."
+      ],
+      "confidence": 0.69,
+      "rationale": "Verified direct evidence in chunk c_2.",
+      "recommended_action": "allow"
+    },
+    {
+      "topic": "Sick Leave",
+      "status": "supported",
+      "evidence_chunk_ids": [
+        "c_4"
+      ],
+      "evidence_snippets": [
+        "2. SICK LEAVE & MEDICAL CONSULTATIONS\n2.1 Full-time staff are eligible for up to 14 working days of paid outpatient sick leave per calendar year. 2.2 For any sick leave extending b"
+      ],
+      "confidence": 0.81,
+      "rationale": "Verified direct evidence in chunk c_4.",
+      "recommended_action": "allow"
+    },
+    {
+      "topic": "Medical Benefits",
+      "status": "supported",
+      "evidence_chunk_ids": [
+        "c_6",
+        "c_8",
+        "c_4"
+      ],
+      "evidence_snippets": [
+        "OCEANIC GLOBAL MARITIME CORP\nSHORE EMPLOYEE POLICY HANDBOOK: SECTION 2 - WORKING HOURS & MEDICAL BENEFITS",
+        "2. HEALTHCARE & MEDICAL INSURANCE BENEFITS\n2.1 Comprehensive group hospitalization and surgical coverage is provided to all active permanent employees with an annual claim ceiling ",
+        "2. SICK LEAVE & MEDICAL CONSULTATIONS\n2.1 Full-time staff are eligible for up to 14 working days of paid outpatient sick leave per calendar year. 2.2 For any sick leave extending b"
+      ],
+      "confidence": 0.82,
+      "rationale": "Verified direct evidence in chunk c_6.",
+      "recommended_action": "allow"
+    },
+    {
+      "topic": "Working Hours and Attendance",
+      "status": "supported",
+      "evidence_chunk_ids": [
+        "c_7",
+        "c_6"
+      ],
+      "evidence_snippets": [
+        "1. WORKING HOURS & ATTENDANCE\n1.1 Standard operational office hours for shore personnel are Monday through Friday, 09:00 to 18:00, incorporating a one-hour lunch intermission. 1.2 ",
+        "OCEANIC GLOBAL MARITIME CORP\nSHORE EMPLOYEE POLICY HANDBOOK: SECTION 2 - WORKING HOURS & MEDICAL BENEFITS"
+      ],
+      "confidence": 0.71,
+      "rationale": "Verified direct evidence in chunk c_7.",
+      "recommended_action": "allow"
+    },
+    {
+      "topic": "Public Holidays",
+      "status": "unsupported",
+      "evidence_chunk_ids": [],
+      "evidence_snippets": [],
+      "confidence": 0.95,
+      "rationale": "No relevant chunks found in the uploaded documents supporting 'Public Holidays'.",
+      "recommended_action": "configure_refusal"
+    }
+  ],
+  "unsupported_topics": [
+    "Public Holidays"
+  ],
+  "summary": "Strong knowledge base coverage (80.0%). All critical topics evidenced.",
+  "created_at": "2026-11-23T18:22:34.451512"
+}

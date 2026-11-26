@@ -1,0 +1,301 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap");
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap");
+@import "tailwindcss";
+
+:root {
+  /* Exact Rubik Design System Tokens */
+  --paper: #FFFFFF;
+  --paper-2: #F5F5F3;
+  --ink: #141414;
+  --ink-soft: #4A4740;
+
+  --red: #E4262D;
+  --blue: #2563B0;
+  --yellow: #F6CF1D;
+  --white: #FBFAF6;
+  --orange: #F2721C;
+  --green: #1F9D5B;
+
+  --pink: #FF8FC8;
+  --lilac: #A98BFF;
+
+  /* Cube scaling unit */
+  --s: clamp(56px, 5.8vw, 84px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: var(--ink);
+  background-color: var(--paper-2);
+  min-height: 100vh;
+  font-family: "Satoshi", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Typography Helpers */
+.font-serif {
+  font-family: "Instrument Serif", Georgia, serif !important;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.font-sans {
+  font-family: "Satoshi", -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+h1, h2, h3, h4, .heading-serif {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+/* Full Width Wrap */
+.wrap {
+  width: 100%;
+  padding-inline: clamp(16px, 4vw, 64px);
+}
+
+/* Neo-Brutalist Rubik Card Styling */
+.card-rubik {
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 var(--ink);
+  background: var(--paper);
+  transition: transform 0.25s cubic-bezier(0.3, 1.5, 0.5, 1), box-shadow 0.25s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+
+.card-rubik-hover:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--ink);
+}
+
+.card-rubik-sm {
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 4px 4px 0 var(--ink);
+  background: var(--paper);
+}
+
+/* Neo-Brutalist Buttons */
+.btn-rubik {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  font-weight: 700;
+  font-family: "Satoshi", sans-serif;
+  font-size: 14px;
+  padding: 12px 20px;
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+  cursor: pointer;
+  text-decoration: none;
+  user-select: none;
+}
+
+.btn-rubik:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.btn-rubik:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.btn-rubik-black {
+  background-color: var(--ink);
+  color: #FFFFFF;
+}
+.btn-rubik-black:hover {
+  background-color: var(--red);
+  color: #FFFFFF;
+}
+
+.btn-rubik-white {
+  background-color: var(--white);
+  color: var(--ink);
+}
+.btn-rubik-white:hover {
+  background-color: #FFFFFF;
+}
+
+.btn-rubik-yellow {
+  background-color: var(--yellow);
+  color: var(--ink);
+}
+.btn-rubik-yellow:hover {
+  background-color: #f8db43;
+}
+
+.btn-rubik-red {
+  background-color: var(--red);
+  color: #FFFFFF;
+}
+.btn-rubik-red:hover {
+  background-color: #d11e25;
+}
+
+.btn-rubik-blue {
+  background-color: var(--blue);
+  color: #FFFFFF;
+}
+
+/* Sticker Tag */
+.badge-rubik {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 4px 10px;
+  border: 1.5px solid var(--ink);
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: "Satoshi", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+/* 3D Rubik's Cube Stage */
+.cube-stage {
+  width: calc(var(--s) * 4.8);
+  height: calc(var(--s) * 4.4);
+  perspective: 1800px;
+  margin-top: calc(var(--s) * 0.05);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  touch-action: none;
+  cursor: grab;
+}
+.cube-stage:active {
+  cursor: grabbing;
+}
+
+.cube-floor-shadow {
+  position: absolute;
+  bottom: calc(var(--s) * 0.15);
+  width: calc(var(--s) * 3.6);
+  height: calc(var(--s) * 1.2);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(20, 20, 20, 0.28) 0%, rgba(20, 20, 20, 0.08) 50%, transparent 75%);
+  filter: blur(4px);
+  pointer-events: none;
+  transform: rotateX(68deg);
+}
+
+.cube-world {
+  width: 0;
+  height: 0;
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.cubie {
+  width: var(--s);
+  height: var(--s);
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.cubie-face {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  background: var(--ink);
+  border-radius: 9%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.cubie-face.f-front  { transform: translateZ(calc(var(--s) * 0.5)); }
+.cubie-face.f-back   { transform: rotateY(180deg) translateZ(calc(var(--s) * 0.5)); }
+.cubie-face.f-right  { transform: rotateY(90deg) translateZ(calc(var(--s) * 0.5)); }
+.cubie-face.f-left   { transform: rotateY(-90deg) translateZ(calc(var(--s) * 0.5)); }
+.cubie-face.f-top    { transform: rotateX(90deg) translateZ(calc(var(--s) * 0.5)); }
+.cubie-face.f-bottom { transform: rotateX(-90deg) translateZ(calc(var(--s) * 0.5)); }
+
+.cube-sticker {
+  width: 86%;
+  height: 86%;
+  border-radius: 14%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: calc(var(--s) * 0.74);
+  font-weight: 400;
+  line-height: 1;
+  box-shadow: inset 0 -4px 0 rgba(0,0,0,0.08), inset 0 3px 0 rgba(255,255,255,0.25);
+  user-select: none;
+  position: relative;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.cube-sticker.special-sticker {
+  font-family: "Satoshi", sans-serif;
+  font-weight: 900;
+  font-size: calc(var(--s) * 0.42);
+}
+
+/* React Flow customizations for Neo-Brutalist look */
+.react-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 4px !important;
+  background: var(--ink) !important;
+  border: 2px solid #FFFFFF !important;
+}
+
+.react-flow__edge-path {
+  stroke: var(--ink) !important;
+  stroke-width: 2.5px !important;
+}
+
+/* Infinite Marquee Animation */
+@keyframes marquee-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 46s linear infinite;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marquee-right 52s linear infinite;
+}
+
+.marquee-container:hover .animate-marquee-left,
+.marquee-container:hover .animate-marquee-right {
+  animation-play-state: paused;
+}

@@ -1,0 +1,47 @@
+{
+  "brief": "I need a procurement assistant that helps marine engineers search spare parts, check catalogue inventory, look up suppliers, and verify technical specifications.",
+  "clarification_questions": [
+    {
+      "id": "q1",
+      "question": "Who is the primary target audience for this agent (e.g. shore employees, vessel crew, general public)?",
+      "category": "audience",
+      "rationale": "Brief does not specify exact target user persona."
+    },
+    {
+      "id": "q2",
+      "question": "What tone of voice should the assistant adopt (e.g. formal, friendly, strictly technical)?",
+      "category": "tone",
+      "rationale": "Tone was not specified in the brief."
+    },
+    {
+      "id": "q3",
+      "question": "Are there specific sensitive topics the agent must strictly refuse (e.g. legal advice, medical claims, salary negotiations)?",
+      "category": "must_refuse",
+      "rationale": "Refusal guardrails must be explicitly defined."
+    },
+    {
+      "id": "q4",
+      "question": "Should the agent strictly abstain when an answer cannot be found in the provided documents?",
+      "category": "scope",
+      "rationale": "Need to confirm strict evidence-only abstention policy."
+    }
+  ],
+  "clarification_answers": [
+    {
+      "question_id": "q1",
+      "answer": "Standard corporate operational guidelines apply."
+    },
+    {
+      "question_id": "q2",
+      "answer": "Standard corporate operational guidelines apply."
+    },
+    {
+      "question_id": "q3",
+      "answer": "Standard corporate operational guidelines apply."
+    },
+    {
+      "question_id": "q4",
+      "answer": "Standard corporate operational guidelines apply."
+    }
+  ]
+}
